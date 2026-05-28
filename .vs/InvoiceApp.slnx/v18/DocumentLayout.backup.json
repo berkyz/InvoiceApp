@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\InvoiceApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\pages\\invoices\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\pages\\invoices\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\pages\\invoices\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\pages\\invoices\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\pages\\invoices\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\pages\\invoices\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\pages\\invoices\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\pages\\invoices\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\models\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\models\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\pages\\invoices\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\pages\\invoices\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\pages\\invoices\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\pages\\invoices\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|c:\\users\\hp\\desktop\\invoiceapp\\invoiceapp\\services\\applicatondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81D5CC7-9C1D-5F5B-AB2D-0E11AC055116}|InvoiceApp\\InvoiceApp.csproj|solutionrelative:invoiceapp\\services\\applicatondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\appsettings.json",
+              "RelativeDocumentMoniker": "InvoiceApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\appsettings.json",
+              "RelativeToolTip": "InvoiceApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T10:26:18.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "InvoiceApp\\Pages\\Invoices\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Edit.cshtml.cs",
+              "RelativeToolTip": "InvoiceApp\\Pages\\Invoices\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T11:11:43.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Program.cs",
+              "RelativeDocumentMoniker": "InvoiceApp\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Program.cs",
+              "RelativeToolTip": "InvoiceApp\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAtwBoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T10:52:46.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "InvoiceApp\\Pages\\Invoices\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Index.cshtml.cs",
+              "RelativeToolTip": "InvoiceApp\\Pages\\Invoices\\Index.cshtml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAtwCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T10:18:02.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Edit.cshtml",
+              "RelativeDocumentMoniker": "InvoiceApp\\Pages\\Invoices\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Edit.cshtml",
+              "RelativeToolTip": "InvoiceApp\\Pages\\Invoices\\Edit.cshtml",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAAAKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T11:11:34.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "InvoiceApp\\Pages\\Invoices\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Create.cshtml.cs",
+              "RelativeToolTip": "InvoiceApp\\Pages\\Invoices\\Create.cshtml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T10:35:45.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InvoiceDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Models\\InvoiceDto.cs",
+              "RelativeDocumentMoniker": "InvoiceApp\\Models\\InvoiceDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Models\\InvoiceDto.cs",
+              "RelativeToolTip": "InvoiceApp\\Models\\InvoiceDto.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA4wBoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T10:27:11.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Create.cshtml",
+              "RelativeDocumentMoniker": "InvoiceApp\\Pages\\Invoices\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Create.cshtml",
+              "RelativeToolTip": "InvoiceApp\\Pages\\Invoices\\Create.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T10:23:17.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "InvoiceApp\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "InvoiceApp\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T10:20:28.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Index.cshtml",
+              "RelativeDocumentMoniker": "InvoiceApp\\Pages\\Invoices\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Pages\\Invoices\\Index.cshtml",
+              "RelativeToolTip": "InvoiceApp\\Pages\\Invoices\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T10:17:45.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "InvoiceApp\\Models\\Invoice.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Models\\Invoice.cs",
+              "RelativeToolTip": "InvoiceApp\\Models\\Invoice.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T11:01:32.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicatonDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Services\\ApplicatonDbContext.cs",
+              "RelativeDocumentMoniker": "InvoiceApp\\Services\\ApplicatonDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\InvoiceApp\\InvoiceApp\\Services\\ApplicatonDbContext.cs",
+              "RelativeToolTip": "InvoiceApp\\Services\\ApplicatonDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T10:49:33.834Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
